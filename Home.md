@@ -24,9 +24,9 @@ We will cover one chapter per week, with the solutions to the exercises pushed t
 
 We will attempt to cover one chapter of the book a week, with a meeting at the end of the week to discuss what we've learned.
 
-1. _Saturday -> Wednesday_: Read the current week's chapter and submit solutions to the repository (see below) no later than 09:00 on the Thursday
-1. _Thursday_: Perform peer review of your allocated targets' work.
-1. _Friday_: Attend a 1 hour meeting to have a light-hearted discussion about the week and any related topics.
+1. **Friday -> Wednesday**: Read the current week's chapter and submit solutions to the repository (see below) no later than 09:00 on the Thursday
+1. **Thursday**: Review day.  Perform peer review of your allocated targets' work, as indicated on the respective chapter Wiki page.
+1. **Friday**: Attend a 1 hour meeting to have a light-hearted discussion about the week and any related topics.
 1. Repeat until the book is complete.
 
 ## Task Submission
