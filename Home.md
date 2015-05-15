@@ -14,10 +14,10 @@ We will cover one chapter per week, with the solutions to the exercises pushed t
 
 | Name                 | Username | Github ID         |
 | -------------------- | -------- | ----------------- |
-| Andrew Davey         | ard      | [ardavey](https://github.com/ardavey)           |
-| Sandy Thomson        | sdt      | [SandyThomson](https://github.com/SandyThomson)      |
-| Alex Deas            | ajd      | [alexdeas](https://github.com/alexdeas)          |
-| Richard Ince         | rpi      | [dickyince](https://github.com/dickyince)         |
+| Andrew Davey         | ard      | [ardavey](https://github.com/ardavey) |
+| Sandy Thomson        | sdt      | [SandyThomson](https://github.com/SandyThomson) |
+| Alex Deas            | ajd      | [alexdeas](https://github.com/alexdeas)         |
+| Richard Ince         | rpi      | [dickyince](https://github.com/dickyince)       |
 
 
 ## Timetable
