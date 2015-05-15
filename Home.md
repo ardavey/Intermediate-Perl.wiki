@@ -1,6 +1,6 @@
 # Perl Training 2015 - Intermediate Perl
 
-From May 2015, members of the Dev Team are undertaking structured Perl training, covering the chapters in [O'Reilly's Intermediate Perl](http://shop.oreilly.com/product/0636920018452.do) book.
+From May 2015, members of the Dev Team are undertaking structured Perl training, covering the chapters in [O'Reilly's Intermediate Perl](http://techbus.safaribooksonline.com/9781449343781) book.
 
 We will cover one chapter per week, with the solutions to the exercises pushed to the [Intermediate-Perl git repository](https://github.com/ardavey/Intermediate-Perl). 
 
