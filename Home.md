@@ -48,3 +48,5 @@ We will attempt to cover one chapter of the book a week, with a meeting at the e
 Each person's work should be reviewed by 2 people, and each person should review 2 people's work every week, on some kind of rotation. I.e. you should not be reviewing the same person's submissions every week.
 
 To see whose work you will review, go to the relevant chapter's Wiki page and find your name in the first column of the table.  Look to the right to see where the 2 "X" marks lie - those are your targets! 
+
+![](http://www.kilblaanfarm.com/alpaca.jpg)
