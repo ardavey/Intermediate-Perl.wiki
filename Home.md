@@ -38,7 +38,7 @@ We will attempt to cover one chapter of the book a week, with a meeting at the e
 
 1. Clone the Intermediate-Perl repository
 1. Create a new branch for the week named &lt;username&gt;\_chapterNN (e.g `ard_chapter01`) and _check it out_.
-1. Write your solutions in the correct subdirectory for the current chapter (e.g. `/chapter01/ard/`) - please don't put them in the root directory.
+1. Write your solutions in a directory named after you in the correct subdirectory for the current chapter (e.g. `/chapter01/ard/`) - please don't put them in the root or `chapterNN` directories.
 1. When you are done, push your branch to origin.
 1. Via the web UI, submit a pull request. This will provide a nice reviewable set of diffs for your reviewers.
 1. Ideally, don't push any more changes to your branch once you've created the pull request.
