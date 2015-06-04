@@ -9,4 +9,4 @@
 | Mike Wambeek                              |  X  |     |     |     | --- |  X  |     |     |
 | Richard Ince                              |     |  X  |     |     |     | --- |  X  |     |
 | Robbie Durie                              |     |     |  X  |     |     |     | --- |  X  |
-| Simon Gross                               |     |     |     |  X  |     |     |     | --- |
+| Simon Gross                               |  X  |     |     |  X  |     |     |     | --- |
