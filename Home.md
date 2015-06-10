@@ -21,7 +21,7 @@ We will cover one chapter per week, with the solutions to the exercises pushed t
 | Mike Wambeek    | mssw     | [Spinodal](https://github.com/Spinodal) |
 | Richard Ince    | rpi      | [dickyince](https://github.com/dickyince) |
 | Robbie Durie    | red      | [Utopia1138](https://github.com/Utopia1138) |
-| Sandy Thomson   | sdt      | [SandyThomson](https://github.com/SandyThomson) |
+| ~~Sandy Thomson~~   | ~~sdt~~      | ~~[SandyThomson](https://github.com/SandyThomson)~~ |
 | Simon Gross     | spg      | [SimonGross](https://github.com/SimonGross) |
 
 
