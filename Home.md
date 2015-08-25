@@ -17,7 +17,7 @@ We will cover one chapter per week, with the solutions to the exercises pushed t
 | Andrew Davey    | ard      | [ardavey](https://github.com/ardavey) |
 | Alex Deas       | ajd      | [alexdeas](https://github.com/alexdeas) |
 | David Thrussell | drjt     | [thruddle](https://github.com/thruddle) |
-| Jonathan Peace  | jxp      | [JPeace2](https://github.com/JPeace2) |
+| ~~Jonathan Peace~~  | ~~jxp~~      | ~~[JPeace2](https://github.com/JPeace2)~~ |
 | Mike Wambeek    | mssw     | [Spinodal](https://github.com/Spinodal) |
 | Richard Ince    | rpi      | [dickyince](https://github.com/dickyince) |
 | Robbie Durie    | red      | [Utopia1138](https://github.com/Utopia1138) |
